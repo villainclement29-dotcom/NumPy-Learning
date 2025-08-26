@@ -1,5 +1,4 @@
 import numpy as np
-from sympy.abc import x
 
 def subject_means(scores: np.ndarray) -> np.ndarray:
     average_per_subject = np.mean(scores, axis=0)
